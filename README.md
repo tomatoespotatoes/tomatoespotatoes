@@ -2,16 +2,6 @@
 
 # cheese
 
-### Developer · C++ · Python · TypeScript
-
-<img
-  src="https://YOUR-SYMMETRICAL-FACE-IMAGE-URL"
-  width="170"
-  alt="Profile"
-/>
-
-<br>
-
 <img
   src="https://komarev.com/ghpvc/?username=tomatoespotatoes&style=flat-square&color=238636"
   alt="Profile Views"
@@ -24,18 +14,6 @@
 <table align="center" width="100%">
 <tr>
 
-<td width="50%" valign="top">
-
-<h3 align="center">About</h3>
-
-<pre>
-user        tomatoespotatoes
-focus       software / tools / local ai
-languages   C++ · Python · TypeScript
-status      building
-</pre>
-
-</td>
 
 <td width="50%" valign="top">
 
