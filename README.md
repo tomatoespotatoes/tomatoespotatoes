@@ -1,7 +1,6 @@
 <div align="center">
 
 # cheese
-
 <img
   src="https://komarev.com/ghpvc/?username=tomatoespotatoes&style=flat-square&color=238636"
   alt="Profile Views"
