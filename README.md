@@ -11,31 +11,6 @@
 
 ---
 
-<table align="center" width="100%">
-<tr>
-
-
-<td width="50%" valign="top">
-
-<h3 align="center">GitHub</h3>
-
-<pre>
-profile     github.com/tomatoespotatoes
-</pre>
-
-<p align="center">
-  <a href="https://github.com/tomatoespotatoes">
-    <img src="https://img.shields.io/badge/GitHub-View_Profile-238636?style=flat-square&logo=github&logoColor=white">
-  </a>
-</p>
-
-</td>
-
-</tr>
-</table>
-
----
-
 <div align="center">
 
 ## Stack
