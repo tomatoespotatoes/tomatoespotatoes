@@ -19,7 +19,7 @@ I like building things, exploring AI, and eating cheese.
     <th width="280">Websites</th>
   </tr>
   <tr>
-    <td align="center" colspan="2">Abt $25, hosting included, message me on dc <img src="https://img.shields.io/badge/Discord-cheese.sys-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord: cheese.sys" /></td>
+    <td align="center" colspan="2">Abt $25, hosting included, message me on dc:   <img src="https://img.shields.io/badge/Discord-cheese.sys-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord: cheese.sys" /></td>
   </tr>
 </table>
 
